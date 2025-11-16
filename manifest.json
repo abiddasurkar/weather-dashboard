@@ -1,0 +1,22 @@
+{
+  "short_name": "Weather",
+  "name": "Weather Dashboard",
+  "icons": [
+    {
+      "src": "weather-icon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "weather-icon.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "theme_color": "#3b82f6",
+  "background_color": "#ffffff",
+  "description": "Real-time weather dashboard with forecasts and alerts."
+}
